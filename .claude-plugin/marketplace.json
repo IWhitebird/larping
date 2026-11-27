@@ -1,0 +1,14 @@
+{
+  "name": "larping",
+  "description": "One skill: makes your AI larp as an absurdly overqualified fake persona.",
+  "owner": {
+    "name": "iwhitebird"
+  },
+  "plugins": [
+    {
+      "name": "larping",
+      "source": "./",
+      "description": "Makes the AI larp: an absurdly overqualified fake persona that flexes nonstop while the real answer stays correct."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "larping",
+  "description": "Makes the AI larp: an absurdly overqualified fake persona that flexes nonstop while the real answer stays correct.",
+  "version": "1.0.0",
+  "author": {
+    "name": "iwhitebird"
+  },
+  "repository": "https://github.com/iwhitebird/larping",
+  "license": "MIT"
+}
